@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/HeroSection";
+import { PopularStories } from "@/components/PopularStories";
 import { FeaturedCategories } from "@/components/FeaturedCategories";
 import { PopularItemsSection } from "@/components/PopularItemsSection";
 import { FreshJuiceSection } from "@/components/FreshJuiceSection";
@@ -15,6 +16,7 @@ export default function HomePage() {
   return (
     <>
       <HeroSection />
+      <PopularStories />
       <FeaturedCategories />
       <PopularItemsSection />
       <FreshJuiceSection />
