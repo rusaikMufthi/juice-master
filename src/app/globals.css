@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --jm-yellow: #ffd600;
+  --jm-green: #16a34a;
+  --jm-red: #d41450;
+  --jm-orange: #ff8c24;
+  --jm-dark: #202020;
+  --jm-cream: #fff9e8;
+  --jm-white: #ffffff;
+  --background: #ffffff;
+  --foreground: #202020;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-yellow: #ffd600;
+  --color-brand-green: #16a34a;
+  --color-brand-red: #d41450;
+  --color-brand-orange: #ff8c24;
+  --color-brand-dark: #202020;
+  --color-brand-cream: #fff9e8;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom subtle scrollbars for horizontal category pills on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
