@@ -10,7 +10,6 @@ import {
   Menu,
   ShoppingBag,
   X,
-  MapPin,
 } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { BRAND } from "@/lib/constants";
@@ -70,14 +69,13 @@ export function Navbar() {
           : "bg-[#FFF9E8]/90 backdrop-blur-sm border-b border-[#FFD600]/25"
       }`}
     >
-      <div className="mx-auto flex h-18 sm:h-20 max-w-7xl items-center justify-between gap-2 sm:gap-4 px-3.5 sm:px-6 lg:px-8">
-        {/* Official Brand Logo */}
+      <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between gap-2.5 px-3 sm:gap-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="flex min-w-0 items-center gap-2.5 sm:gap-3 group shrink focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D41450] rounded-xl"
+          className="group flex shrink-0 items-center rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D41450]"
           aria-label="Juice Master LK Home"
         >
-          <div className="relative h-10 w-10 sm:h-13 sm:w-13 shrink-0 overflow-hidden rounded-xl border-2 border-[#FFD600] bg-[#FFD600] shadow-sm transition-transform duration-200 group-hover:scale-[1.03]">
+          <div className="relative h-10 w-10 overflow-hidden rounded-xl border-2 border-[#FFD600] bg-[#FFD600] shadow-sm transition-transform duration-200 group-hover:scale-[1.03] sm:h-13 sm:w-13">
             <Image
               src="/images/logo.png"
               alt="Juice Master LK official logo"
@@ -86,15 +84,6 @@ export function Navbar() {
               className="object-contain"
               preload
             />
-          </div>
-          <div className="flex min-w-0 flex-col">
-            <span className="truncate font-heading text-sm sm:text-lg font-extrabold tracking-tight text-[#202020] leading-none">
-              JUICE MASTER <span className="text-[#D41450]">LK</span>
-            </span>
-            <span className="mt-1 hidden sm:inline-flex items-center gap-1 text-[11px] font-medium text-[#16A34A]">
-              <MapPin className="h-3 w-3 shrink-0" />
-              Wellawatta · Open 7 AM – 11 PM
-            </span>
           </div>
         </Link>
 
@@ -125,7 +114,7 @@ export function Navbar() {
         </nav>
 
         {/* Right Side CTAs */}
-        <div className="flex shrink-0 items-center gap-2 sm:gap-2.5">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
           {/* Desktop & Tablet Order Now Dropdown */}
           <div className="relative" ref={dropdownRef}>
             <button
@@ -133,7 +122,7 @@ export function Navbar() {
               onClick={() => setOrderOpen((prev) => !prev)}
               aria-expanded={orderOpen}
               aria-haspopup="menu"
-              className="inline-flex min-h-[42px] sm:min-h-[44px] items-center gap-1.5 sm:gap-2 whitespace-nowrap rounded-full bg-[#D41450] px-3 sm:px-5 py-2 sm:py-2.5 text-xs sm:text-sm font-bold text-white shadow-md shadow-[#D41450]/20 transition-all hover:bg-[#b51042] hover:shadow-lg active:scale-[0.98] cursor-pointer"
+              className="inline-flex min-h-[40px] sm:min-h-[44px] items-center gap-1.5 whitespace-nowrap rounded-full bg-[#D41450] px-3 sm:gap-2 sm:px-5 py-2 text-xs sm:py-2.5 sm:text-sm font-bold text-white shadow-md shadow-[#D41450]/20 transition-all hover:bg-[#b51042] hover:shadow-lg active:scale-[0.98] cursor-pointer"
             >
               <ShoppingBag className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
               <span>Order Now</span>
@@ -218,7 +207,7 @@ export function Navbar() {
             }
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-black/10 bg-white text-[#202020] shadow-xs transition-colors hover:bg-[#FFF9E8] lg:hidden cursor-pointer"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-black/10 bg-white text-[#202020] shadow-xs transition-colors hover:bg-[#FFF9E8] lg:hidden cursor-pointer"
           >
             {mobileOpen ? (
               <X className="h-5 w-5" />
