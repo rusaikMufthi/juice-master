@@ -127,7 +127,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "milkshakes-iced",
     title: "Milkshakes & Iced Drinks",
     description: "Creamy mango, dates, chocolate & vanilla shakes plus iced brews.",
-    image: "/images/milkshake-chocolate.jpg",
+    image: "/images/menu/chocolate-milkshake.jpg",
     itemCountLabel: "6 Varieties",
     accentColor: "#FF8C24",
     href: "/menu?category=milkshakes-iced",
@@ -136,7 +136,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "breakfast",
     title: "Breakfast",
     description: "Pol Rotti & Sambal, Suruttappam pancakes & hot sandwiches.",
-    image: "/images/breakfast-pol-rotti-tea.jpg",
+    image: "/images/menu/pol-rotti-sambal.jpg",
     itemCountLabel: "5–10 min prep",
     accentColor: "#FFD600",
     href: "/menu?category=breakfast",
@@ -145,7 +145,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "hot-beverages",
     title: "Hot Beverages",
     description: "Rich Milk Tea, Plain Tea, Lime Plain Tea, Black Coffee & Nescafe.",
-    image: "/images/hot-coffee.jpg",
+    image: "/images/menu/black-coffee.jpg",
     itemCountLabel: "5 Varieties",
     accentColor: "#D41450",
     href: "/menu?category=hot-beverages",
@@ -154,7 +154,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "short-eats",
     title: "Short Eats",
     description: "Crispy Samosa, Pettis & Cutlets prepared fresh in 5–10 minutes.",
-    image: "/images/short-cutlet.jpg",
+    image: "/images/menu/cutlet.jpg",
     itemCountLabel: "Rs. 120/- each",
     accentColor: "#FF8C24",
     href: "/menu?category=short-eats",
@@ -172,7 +172,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "noodles",
     title: "Noodles",
     description: "Signature Cheese Noodles in single portions and 4-person Family Packs.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/chicken-cheese-noodles.jpg",
     itemCountLabel: "One & Family",
     accentColor: "#FFD600",
     href: "/menu?category=noodles",
@@ -181,7 +181,7 @@ export const FEATURED_CATEGORIES: FeaturedCategory[] = [
     id: "fried-rice",
     title: "Fried Rice",
     description: "Savoury Chicken Fried Rice served fresh 12:00 PM – 9:30 PM.",
-    image: "/images/chicken-fried-rice.jpg",
+    image: "/images/menu/chicken-fried-rice-menu.jpg",
     itemCountLabel: "Rs. 450/- only",
     accentColor: "#16A34A",
     href: "/menu?category=fried-rice",
@@ -198,7 +198,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "breakfast",
     prepTime: "5–10 minutes",
     description: "Fluffy spiced omelette tucked in fresh bread.",
-    image: "/images/breakfast-sandwich.jpg",
+    image: "/images/menu/omelette-bread-sandwich.jpg",
   },
   {
     id: "bf-tuna-sandwich",
@@ -208,7 +208,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "breakfast",
     prepTime: "5–10 minutes",
     description: "Seasoned tuna filling served in soft bread slices.",
-    image: "/images/breakfast-sandwich.jpg",
+    image: "/images/menu/tuna-bread-sandwich.jpg",
   },
   {
     id: "bf-pol-rotti",
@@ -218,7 +218,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "breakfast",
     prepTime: "5–10 minutes",
     description: "Three warm coconut rottis paired with spicy Sri Lankan sambal.",
-    image: "/images/breakfast-pol-rotti-tea.jpg",
+    image: "/images/menu/pol-rotti-sambal.jpg",
     popular: true,
     badge: "Local Favourite",
   },
@@ -230,7 +230,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "breakfast",
     prepTime: "5–10 minutes",
     description: "Traditional rolled sweet coconut pancake.",
-    image: "/images/breakfast-pancake.jpg",
+    image: "/images/menu/pancake-suruttappam.jpg",
   },
 
   // B. HOT BEVERAGES
@@ -242,7 +242,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "hot-beverages",
     prepTime: "5–10 minutes",
     description: "Rich, frothy Sri Lankan milk tea brewed hot.",
-    image: "/images/breakfast-pol-rotti-tea.jpg",
+    image: "/images/menu/milk-tea.jpg",
     popular: true,
   },
   {
@@ -253,7 +253,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "hot-beverages",
     prepTime: "5–10 minutes",
     description: "Classic aromatic Ceylon plain black tea.",
-    image: "/images/hot-plain-tea.jpg",
+    image: "/images/menu/plain-tea.jpg",
   },
   {
     id: "hb-lime-plain-tea",
@@ -263,7 +263,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "hot-beverages",
     prepTime: "5–10 minutes",
     description: "Warm Ceylon plain tea finished with a zesty squeeze of fresh lime.",
-    image: "/images/hot-plain-tea.jpg",
+    image: "/images/menu/lime-plain-tea.jpg",
   },
   {
     id: "hb-black-coffee",
@@ -273,7 +273,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "hot-beverages",
     prepTime: "5–10 minutes",
     description: "Bold, freshly brewed hot black coffee.",
-    image: "/images/hot-coffee.jpg",
+    image: "/images/menu/black-coffee.jpg",
   },
   {
     id: "hb-nescafe",
@@ -283,7 +283,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "hot-beverages",
     prepTime: "5–10 minutes",
     description: "Smooth, creamy hot Nescafe mug.",
-    image: "/images/hot-coffee.jpg",
+    image: "/images/menu/nescafe.jpg",
   },
 
   // C. SHORT EATS
@@ -295,7 +295,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "short-eats",
     prepTime: "5–10 minutes",
     description: "Crisp golden triangular pastry with savoury spiced filling.",
-    image: "/images/short-samosa.jpg",
+    image: "/images/menu/samosa.jpg",
   },
   {
     id: "se-pettis",
@@ -305,7 +305,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "short-eats",
     prepTime: "5–10 minutes",
     description: "Flaky, golden-fried Sri Lankan half-moon pastry.",
-    image: "/images/short-pettis.jpg",
+    image: "/images/menu/patties.jpg",
   },
   {
     id: "se-cutlet",
@@ -315,7 +315,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "short-eats",
     prepTime: "5–10 minutes",
     description: "Crispy breaded Sri Lankan spiced cutlet.",
-    image: "/images/short-cutlet.jpg",
+    image: "/images/menu/cutlet.jpg",
   },
 
   // D. CAKES
@@ -326,7 +326,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 100,
     category: "cakes",
     description: "Soft, golden classic butter cake served by the piece.",
-    image: "/images/cake-butter.jpg",
+    image: "/images/menu/butter-cake.jpg",
   },
   {
     id: "ck-chocolate",
@@ -335,7 +335,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 150,
     category: "cakes",
     description: "Rich chocolate sponge cake served by the piece.",
-    image: "/images/cake-chocolate.jpg",
+    image: "/images/menu/chocolate-cake.jpg",
   },
 
   // E. FRESH JUICES (16)
@@ -357,7 +357,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 350,
     category: "fresh-juices",
     description: "Crisp, tangy fresh lemon juice served ice-cold.",
-    image: "/images/juice-lemon.jpg",
+    image: "/images/menu/lemon-juice.jpg",
   },
   {
     id: "fj-orange",
@@ -366,7 +366,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 400,
     category: "fresh-juices",
     description: "Bright, freshly squeezed sweet orange juice.",
-    image: "/images/juice-orange.jpg",
+    image: "/images/menu/orange-juice.jpg",
     popular: true,
   },
   {
@@ -376,7 +376,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 450,
     category: "fresh-juices",
     description: "Refreshing, crisp pressed apple juice.",
-    image: "/images/juice-apple.jpg",
+    image: "/images/menu/apple-juice.jpg",
   },
   {
     id: "fj-avocado",
@@ -385,7 +385,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 400,
     category: "fresh-juices",
     description: "Rich, creamy fresh avocado blend.",
-    image: "/images/juice-avocado.jpg",
+    image: "/images/menu/avocado-juice.jpg",
     popular: true,
     badge: "Creamy Classic",
   },
@@ -396,7 +396,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 350,
     category: "fresh-juices",
     description: "Smooth, naturally sweet tropical papaya juice.",
-    image: "/images/juice-papaya.jpg",
+    image: "/images/menu/papaya-juice.jpg",
   },
   {
     id: "fj-pineapple",
@@ -405,7 +405,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 400,
     category: "fresh-juices",
     description: "Zesty, sunlit golden pineapple juice.",
-    image: "/images/juice-pineapple.jpg",
+    image: "/images/menu/pineapple-juice.jpg",
   },
   {
     id: "fj-passion",
@@ -423,7 +423,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 350,
     category: "fresh-juices",
     description: "Cool, hydrating ruby-red watermelon juice.",
-    image: "/images/juice-watermelon.jpg",
+    image: "/images/menu/watermelon-juice.jpg",
     popular: true,
   },
   {
@@ -433,7 +433,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 650,
     category: "fresh-juices",
     description: "Bold, ruby-red freshly pressed pomegranate juice.",
-    image: "/images/juice-pomegranate.jpg",
+    image: "/images/menu/pomegranate-juice.jpg",
     badge: "Premium Pick",
   },
   {
@@ -470,7 +470,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 350,
     category: "fresh-juices",
     description: "Ultra-cooling, crisp green cucumber refreshment.",
-    image: "/images/juice-cucumber.jpg",
+    image: "/images/menu/cucumber-juice.jpg",
   },
   {
     id: "fj-mixed-fruit",
@@ -489,7 +489,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 400,
     category: "fresh-juices",
     description: "Authentic Sri Lankan Wood Apple (Divul) juice with rich sweet-tangy depth.",
-    image: "/images/juice-woodapple.jpg",
+    image: "/images/menu/wood-apple-juice.jpg",
     badge: "Sri Lankan Classic",
   },
 
@@ -520,7 +520,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 500,
     category: "milkshakes-iced",
     description: "Classic velvety vanilla bean milkshake.",
-    image: "/images/milkshake-vanilla.jpg",
+    image: "/images/menu/vanilla-milkshake.jpg",
   },
   {
     id: "mk-chocolate",
@@ -529,7 +529,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 500,
     category: "milkshakes-iced",
     description: "Thick, indulgent chocolate milkshake.",
-    image: "/images/milkshake-chocolate.jpg",
+    image: "/images/menu/chocolate-milkshake.jpg",
     popular: true,
   },
   {
@@ -539,7 +539,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 600,
     category: "milkshakes-iced",
     description: "Creamy fresh mango milkshake blended smooth.",
-    image: "/images/milkshake-mango.jpg",
+    image: "/images/menu/mango-milkshake.jpg",
   },
   {
     id: "mk-dates",
@@ -559,7 +559,7 @@ export const MENU_ITEMS: MenuItem[] = [
     numericPrice: 450,
     category: "desserts",
     description: "Chilled medley of freshly diced tropical fruits.",
-    image: "/images/dessert-fruit-salad.jpg",
+    image: "/images/menu/fruit-salad.jpg",
   },
   {
     id: "ds-fruit-salad-ice-cream",
@@ -593,7 +593,7 @@ export const MENU_ITEMS: MenuItem[] = [
     serving: "One Person",
     packType: "one-person",
     description: "Cheesy wok-tossed noodles in plain or vegetable style.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/plain-veg-cheese-noodles.jpg",
   },
   {
     id: "nm-one-tuna",
@@ -605,7 +605,7 @@ export const MENU_ITEMS: MenuItem[] = [
     serving: "One Person",
     packType: "one-person",
     description: "Cheesy noodles loaded with savoury seasoned tuna.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/tuna-cheese-noodles.jpg",
   },
   {
     id: "nm-one-chicken",
@@ -617,7 +617,7 @@ export const MENU_ITEMS: MenuItem[] = [
     serving: "One Person",
     packType: "one-person",
     description: "Rich melted cheese noodles tossed with tender chicken.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/chicken-cheese-noodles.jpg",
     popular: true,
     badge: "Most Popular",
   },
@@ -631,7 +631,7 @@ export const MENU_ITEMS: MenuItem[] = [
     serving: "One Person",
     packType: "one-person",
     description: "Comforting cheesy noodles topped with sliced sausages.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/sausage-cheese-noodles.jpg",
   },
   {
     id: "nm-fam-veg",
@@ -644,7 +644,7 @@ export const MENU_ITEMS: MenuItem[] = [
     packType: "family-pack",
     badge: "Family Pack · 4 Persons",
     description: "Generous 4-person sharing portion of cheesy plain or veg noodles.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/plain-veg-cheese-noodles-family-pack.jpg",
   },
   {
     id: "nm-fam-tuna",
@@ -657,7 +657,7 @@ export const MENU_ITEMS: MenuItem[] = [
     packType: "family-pack",
     badge: "Family Pack · 4 Persons",
     description: "4-person sharing platter of cheesy tuna noodles.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/tuna-cheese-noodles-family-pack.jpg",
   },
   {
     id: "nm-fam-chicken",
@@ -670,7 +670,7 @@ export const MENU_ITEMS: MenuItem[] = [
     packType: "family-pack",
     badge: "Family Pack · 4 Persons",
     description: "4-person family feast of cheesy chicken noodles.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/chicken-cheese-noodles-family-pack.jpg",
   },
   {
     id: "nm-fam-sausages",
@@ -683,7 +683,7 @@ export const MENU_ITEMS: MenuItem[] = [
     packType: "family-pack",
     badge: "Family Pack · 4 Persons",
     description: "4-person family pack of cheesy sausage noodles.",
-    image: "/images/noodles-master.jpg",
+    image: "/images/menu/sausage-cheese-noodles-family-pack.jpg",
   },
 
   // I. CHICKEN FRIED RICE SPECIAL
@@ -697,7 +697,7 @@ export const MENU_ITEMS: MenuItem[] = [
     availability: "12:00 PM – 9:30 PM ONLY",
     badge: "12:00 PM – 9:30 PM ONLY",
     description: "Aromatic golden Chicken Fried Rice served hot for 1 person.",
-    image: "/images/chicken-fried-rice.jpg",
+    image: "/images/menu/chicken-fried-rice-menu.jpg",
     popular: true,
   },
 ];
