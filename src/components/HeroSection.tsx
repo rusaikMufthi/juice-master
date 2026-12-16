@@ -51,7 +51,7 @@ export function HeroSection() {
             </span>
             <span className="min-w-0">
               <span className="block text-[11px] font-extrabold tracking-[0.08em] text-[#202020] sm:text-xs">
-                WELLAWATTA, COLOMBO
+                WELLAWATTA, COLOMBO 06
               </span>
               <span className="mt-0.5 flex items-center gap-1.5 text-xs font-medium text-[#202020]/65 sm:text-sm">
                 <Clock
