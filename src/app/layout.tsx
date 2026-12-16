@@ -6,7 +6,9 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { MotionProvider } from "@/components/MotionProvider";
-import { SeasonalThemeProvider } from "@/components/SeasonalThemeProvider";
+import { SeasonalProvider } from "@/components/seasonal/SeasonalProvider";
+import { SeasonalBanner } from "@/components/seasonal/SeasonalBanner";
+import { SeasonalDecorations } from "@/components/seasonal/SeasonalDecorations";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -126,14 +128,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <SeasonalThemeProvider>
+        <SeasonalProvider>
+          <SeasonalBanner />
+          <SeasonalDecorations />
           <MotionProvider>
             <Navbar />
-            <main className="flex-1">{children}</main>
+            <main className="relative z-[1] flex-1">{children}</main>
             <Footer />
             <WhatsAppFloat />
           </MotionProvider>
-        </SeasonalThemeProvider>
+        </SeasonalProvider>
       </body>
     </html>
   );

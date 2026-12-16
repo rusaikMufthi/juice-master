@@ -12,7 +12,8 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 import { BRAND } from "@/lib/constants";
-import { useSeasonalTheme } from "@/components/SeasonalThemeProvider";
+import { useSeasonalExperience } from "@/components/seasonal/SeasonalProvider";
+import { SeasonalHeroArtwork } from "@/components/seasonal/SeasonalHeroArtwork";
 
 const HERO_FEATURES = [
   {
@@ -34,36 +35,12 @@ const HERO_FEATURES = [
 ];
 
 export function HeroSection() {
-  const theme = useSeasonalTheme();
-  const seasonalCopy = {
-    christmas: {
-      heading: ["Celebrate the Season", "with a Fresh Sip!"],
-      image: "/images/juice-pomegranate.jpg",
-      imageAlt: "Fresh pomegranate juice at Juice Master LK",
-      photoCaption: "A little festive joy in every glass",
-      badge: "Christmas at Juice Master",
-    },
-    "new-year": {
-      heading: ["Welcome the New Year", "with Freshness!"],
-      image: "/images/hero-glass.jpg",
-      imageAlt: "A refreshing fresh juice at Juice Master LK",
-      photoCaption: "Raise a glass to fresh beginnings",
-      badge: "Celebrate a fresh start",
-    },
-    normal: {
-      heading: ["FRESHNESS IN", "EVERY SIP."],
-      image: "/images/hero-main.jpg",
-      imageAlt:
-        "Fresh mango, orange, watermelon, and pineapple juices with tropical fruit at Juice Master LK",
-      photoCaption: "Freshly pressed, every day",
-      badge: "",
-    },
-  }[theme];
+  const { experience, currentYear } = useSeasonalExperience();
 
   return (
     <section
       id="home"
-      className="seasonal-hero relative overflow-hidden bg-[var(--seasonal-hero-bg)] py-7 sm:py-10 lg:py-14"
+      className={`seasonal-hero seasonal-hero--${experience.id} relative overflow-hidden bg-[var(--seasonal-hero-bg)] py-7 sm:py-10 lg:py-14`}
     >
       <div className="relative z-10 mx-auto grid max-w-7xl grid-cols-1 items-center gap-x-12 gap-y-7 px-4 sm:px-6 md:grid-cols-2 md:gap-x-8 lg:gap-x-12 lg:gap-y-4 lg:px-8">
         <motion.div
@@ -93,24 +70,25 @@ export function HeroSection() {
           <div className="space-y-2.5">
             <h1
               className={`font-heading font-extrabold leading-[1.04] tracking-tight text-[#202020] ${
-                theme === "normal"
+                experience.id === "normal"
                   ? "text-[2.35rem] sm:text-5xl md:text-[2.4rem] lg:text-[3.55rem]"
                   : "text-[1.9rem] sm:text-4xl md:text-[2rem] lg:text-[3rem]"
               }`}
             >
-              {seasonalCopy.heading[0]}
+              <span className="text-[var(--seasonal-foreground)]">
+                {experience.headline[0]}
+              </span>
               <span className="block text-[var(--seasonal-accent)]">
-                {seasonalCopy.heading[1]}
+                {experience.headline[1]}
               </span>
             </h1>
-            <p className="font-heading text-lg font-semibold leading-snug text-[#202020]/85 sm:text-xl">
-              Your Daily Dose of Freshness, Flavour &amp; Happiness.
+            <p className="font-heading text-lg font-semibold leading-snug text-[var(--seasonal-foreground)] sm:text-xl">
+              {experience.supportingText}
             </p>
           </div>
 
-          <p className="max-w-xl text-sm leading-relaxed text-[#202020]/70 sm:text-base">
-            Discover freshly prepared juices, creamy milkshakes, delicious
-            meals and refreshing treats at Juice Master, Wellawatta.
+          <p className="max-w-xl text-sm leading-relaxed text-[var(--seasonal-muted)] sm:text-base">
+            {experience.description}
           </p>
         </motion.div>
 
@@ -122,34 +100,29 @@ export function HeroSection() {
         >
           <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[1.75rem] border border-white bg-[#FFF9E8] shadow-[0_18px_48px_rgba(32,32,32,0.12)]">
             <Image
-              src={seasonalCopy.image}
-              alt={seasonalCopy.imageAlt}
+              src={experience.image}
+              alt={experience.imageAlt}
               fill
               sizes="(max-width: 1023px) 100vw, 50vw"
               className="object-cover"
-              preload={theme === "normal"}
+              preload={experience.id === "normal"}
             />
             <div
               aria-hidden="true"
               className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"
             />
-            {theme !== "normal" && (
+            {experience.id !== "normal" && (
               <>
-                <div
-                  aria-hidden="true"
-                  className={`seasonal-particles seasonal-particles-${theme}`}
-                >
-                  {Array.from({ length: 7 }, (_, index) => (
-                    <span key={index} />
-                  ))}
-                </div>
+                <SeasonalHeroArtwork experienceId={experience.id} />
                 <span className="absolute right-3 top-3 rounded-full border border-white/40 bg-black/25 px-3 py-1.5 text-[10px] font-bold tracking-wide text-white backdrop-blur-sm sm:right-5 sm:top-5 sm:text-xs">
-                  {seasonalCopy.badge}
+                  {experience.id === "new-year"
+                    ? `${experience.displayName} ${currentYear}`
+                    : experience.displayName}
                 </span>
               </>
             )}
             <p className="absolute bottom-4 left-4 rounded-full bg-white/95 px-3.5 py-2 text-xs font-bold text-[#202020] shadow-sm sm:bottom-5 sm:left-5 sm:text-sm">
-              {seasonalCopy.photoCaption}
+              {experience.photoCaption}
             </p>
           </div>
         </motion.div>
@@ -157,7 +130,7 @@ export function HeroSection() {
         <div className="space-y-5 md:col-span-2 md:row-start-2 lg:col-span-1 lg:col-start-1">
           <Link
             href="/menu"
-            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[var(--seasonal-cta)] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#D41450]/15 transition-all hover:-translate-y-0.5 hover:bg-[var(--seasonal-cta-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--seasonal-accent)] sm:w-auto sm:text-base"
+            className="seasonal-cta-shadow inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[var(--seasonal-cta)] px-6 py-3 text-sm font-bold text-[var(--seasonal-cta-foreground)] transition-all hover:-translate-y-0.5 hover:bg-[var(--seasonal-cta-hover)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--seasonal-accent)] sm:w-auto sm:text-base"
           >
             Explore Our Menu
             <ArrowRight className="h-5 w-5" aria-hidden="true" />

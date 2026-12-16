@@ -29,7 +29,7 @@ export function MenuCard({
     <motion.article
       whileHover={{ y: -4 }}
       transition={{ duration: 0.22 }}
-      className={`group flex flex-col overflow-hidden rounded-2xl border transition-shadow duration-300 ${
+      className={`seasonal-themed-card group relative flex flex-col overflow-hidden rounded-2xl border transition-shadow duration-300 ${
         isDark
           ? "border-white/10 bg-[#262626] text-white shadow-lg hover:border-[#FFD600]/45"
           : "border-black/8 bg-white text-[#202020] shadow-[0_6px_24px_rgba(32,32,32,0.05)] hover:shadow-[0_14px_34px_rgba(32,32,32,0.10)]"

@@ -50,7 +50,7 @@ export function FeaturedCategories() {
             >
               <Link
                 href={category.href}
-                className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-black/8 bg-[#FFFDF7] shadow-[0_6px_24px_rgba(32,32,32,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_38px_rgba(32,32,32,0.11)]"
+                className="seasonal-themed-card group relative flex h-full flex-col overflow-hidden rounded-3xl border border-black/8 bg-[#FFFDF7] shadow-[0_6px_24px_rgba(32,32,32,0.05)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_38px_rgba(32,32,32,0.11)]"
               >
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#FFF9E8]">
                   <Image

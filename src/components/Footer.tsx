@@ -9,11 +9,13 @@ import {
 import { BRAND } from "@/lib/constants";
 import { FEATURED_CATEGORIES } from "@/data/menu";
 import { SocialIcons } from "@/components/SocialIcons";
+import { SeasonalFooterAccent } from "@/components/seasonal/SeasonalFooterAccent";
 
 export function Footer() {
   return (
-    <footer className="bg-[#161816] text-white border-t border-white/10">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-[#161816] text-white">
+      <SeasonalFooterAccent />
+      <div className="relative z-10 mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">

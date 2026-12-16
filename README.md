@@ -55,3 +55,21 @@ For the first deployment:
 The production files are generated in `out/` by `npm run build`. This static
 deployment does not provide Next.js server-only features such as server-side
 request handling or API routes.
+
+## Seasonal experiences
+
+Recurring seasonal experiences are configured in
+`src/lib/seasonal/seasonal-config.ts` and use the `Asia/Colombo` calendar.
+Christmas, New Year, Valentine's Day, and the April 10–15 Avurudu display window
+repeat automatically. The theme preview is available only in development, for
+example `http://localhost:3000/?seasonalPreview=christmas`; supported values are
+`christmas`, `new-year`, `valentines`, `ramadan`, `eid-al-fitr`, `eid-al-adha`,
+`avurudu`, and `normal`.
+
+Ramadan and Eid remain inactive until their official Sri Lankan dates are
+confirmed. Add each year's inclusive `start` and `end` dates to that event's
+`datesByYear` map in `seasonal-config.ts`, then publish the static site. This
+changes the calendar data only; the seasonal engine and decorations are reused.
+Events can be disabled or reprioritized there, and `dateOverrides` maps a
+specific Colombo `YYYY-MM-DD` to an event when an official local observance
+needs a one-day adjustment.

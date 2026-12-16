@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./seasonal.css";
 
 :root {
   --jm-yellow: #ffd600;
@@ -11,109 +12,21 @@
   --background: #ffffff;
   --foreground: #202020;
   --seasonal-hero-bg: #fffdf7;
+  --seasonal-foreground: #202020;
+  --seasonal-muted: rgba(32, 32, 32, 0.72);
   --seasonal-accent: #d41450;
   --seasonal-secondary: #16a34a;
   --seasonal-gold: #ffd600;
   --seasonal-cta: #d41450;
   --seasonal-cta-hover: #b51042;
-}
-
-html[data-seasonal-theme="christmas"] {
-  --seasonal-hero-bg: #fff8f1;
-  --seasonal-accent: #a51d35;
-  --seasonal-secondary: #17633b;
-  --seasonal-gold: #b68a36;
-  --seasonal-cta: #a51d35;
-  --seasonal-cta-hover: #82162a;
-  --seasonal-particle-color: rgba(255, 255, 255, 0.9);
-}
-
-html[data-seasonal-theme="new-year"] {
-  --seasonal-hero-bg: #fffaf0;
-  --seasonal-accent: #9a6b18;
-  --seasonal-secondary: #293044;
-  --seasonal-gold: #c59a3d;
-  --seasonal-cta: #9a6b18;
-  --seasonal-cta-hover: #775112;
-  --seasonal-particle-color: rgba(255, 220, 130, 0.95);
-}
-
-.seasonal-particles {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.seasonal-particles span {
-  position: absolute;
-  top: -8%;
-  width: 5px;
-  height: 5px;
-  border-radius: 9999px;
-  background: var(--seasonal-particle-color);
-  opacity: 0;
-  animation: seasonal-particle-fall 6s linear infinite;
-  animation-delay: calc(var(--particle-index) * -0.8s);
-}
-
-.seasonal-particles span:nth-child(1) { --particle-index: 0; left: 8%; }
-.seasonal-particles span:nth-child(2) { --particle-index: 1; left: 19%; }
-.seasonal-particles span:nth-child(3) { --particle-index: 2; left: 31%; }
-.seasonal-particles span:nth-child(4) { --particle-index: 3; left: 44%; }
-.seasonal-particles span:nth-child(5) { --particle-index: 4; left: 59%; }
-.seasonal-particles span:nth-child(6) { --particle-index: 5; left: 76%; }
-.seasonal-particles span:nth-child(7) { --particle-index: 6; left: 90%; }
-
-.seasonal-particles-new-year span {
-  width: 4px;
-  height: 10px;
-  border-radius: 1px;
-  background: #e6b84a;
-}
-
-.seasonal-hero::before {
-  position: absolute;
-  inset: 0;
-  display: none;
-  pointer-events: none;
-  content: "";
-  background-image:
-    radial-gradient(
-      ellipse at 92% 8%,
-      color-mix(in srgb, var(--seasonal-secondary) 9%, transparent),
-      transparent 36%
-    ),
-    radial-gradient(
-      ellipse at 8% 84%,
-      color-mix(in srgb, var(--seasonal-gold) 12%, transparent),
-      transparent 33%
-    );
-}
-
-html[data-seasonal-theme="christmas"] .seasonal-hero::before,
-html[data-seasonal-theme="new-year"] .seasonal-hero::before {
-  display: block;
-}
-
-@keyframes seasonal-particle-fall {
-  0% {
-    transform: translate3d(0, -8px, 0) rotate(0deg);
-    opacity: 0;
-  }
-  12% { opacity: 0.75; }
-  88% { opacity: 0.65; }
-  100% {
-    transform: translate3d(14px, 115%, 0) rotate(160deg);
-    opacity: 0;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .seasonal-particles span {
-    animation: none;
-    opacity: 0.45;
-  }
+  --seasonal-cta-foreground: #ffffff;
+  --seasonal-banner-bg: #fff9e8;
+  --seasonal-banner-foreground: #202020;
+  --seasonal-nav-bg: #fff9e8;
+  --seasonal-nav-foreground: #202020;
+  --seasonal-particle-primary: #ffd600;
+  --seasonal-particle-secondary: #16a34a;
+  --seasonal-particle-tertiary: #ff8c24;
 }
 
 @theme inline {

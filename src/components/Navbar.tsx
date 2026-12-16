@@ -65,8 +65,8 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-[100] w-full transition-all duration-300 ${
         scrolled
-          ? "bg-white/95 backdrop-blur-md shadow-[0_8px_30px_rgba(32,32,32,0.08)] border-b border-black/5"
-          : "bg-[var(--seasonal-hero-bg)]/90 backdrop-blur-sm border-b border-[#FFD600]/25"
+          ? "bg-white/95 text-[#202020] backdrop-blur-md shadow-[0_8px_30px_rgba(32,32,32,0.08)] border-b border-black/5"
+          : "bg-[var(--seasonal-nav-bg)]/90 text-[var(--seasonal-nav-foreground)] backdrop-blur-sm border-b border-[var(--seasonal-accent)]/25"
       }`}
     >
       <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between gap-2.5 px-3 sm:gap-4 sm:px-6 lg:px-8">
@@ -104,7 +104,11 @@ export function Navbar() {
                 className={`rounded-full px-3.5 py-2 text-sm font-semibold transition-colors ${
                   isActive
                     ? "bg-[#FFD600]/30 text-[#202020]"
-                    : "text-[#202020]/80 hover:bg-[#FFF9E8] hover:text-[#D41450]"
+                    : `${
+                        scrolled
+                          ? "text-[#202020]/80"
+                          : "text-[var(--seasonal-nav-foreground)]/80"
+                      } hover:bg-[#FFF9E8] hover:text-[var(--seasonal-accent)]`
                 }`}
               >
                 {link.label}
@@ -122,7 +126,7 @@ export function Navbar() {
               onClick={() => setOrderOpen((prev) => !prev)}
               aria-expanded={orderOpen}
               aria-haspopup="menu"
-              className="inline-flex min-h-[40px] sm:min-h-[44px] items-center gap-1.5 whitespace-nowrap rounded-full bg-[var(--seasonal-cta)] px-3 sm:gap-2 sm:px-5 py-2 text-xs sm:py-2.5 sm:text-sm font-bold text-white shadow-md shadow-[#D41450]/20 transition-all hover:bg-[var(--seasonal-cta-hover)] hover:shadow-lg active:scale-[0.98] cursor-pointer"
+              className="seasonal-cta-shadow inline-flex min-h-[40px] sm:min-h-[44px] items-center gap-1.5 whitespace-nowrap rounded-full bg-[var(--seasonal-cta)] px-3 sm:gap-2 sm:px-5 py-2 text-xs sm:py-2.5 sm:text-sm font-bold text-[var(--seasonal-cta-foreground)] transition-all hover:bg-[var(--seasonal-cta-hover)] hover:shadow-lg active:scale-[0.98] cursor-pointer"
             >
               <ShoppingBag className="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0" />
               <span>Order Now</span>
